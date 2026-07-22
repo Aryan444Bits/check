@@ -2,7 +2,7 @@ import React from 'react';
 import { motion } from 'framer-motion';
 import { Calendar, Briefcase, Award, CheckCircle2 } from 'lucide-react';
 import { resumeData } from '../data/resumeData';
-import './Experience.css';
+import '../styles/Experience.css';
 
 const Experience = () => {
   const experiences = resumeData.experience;

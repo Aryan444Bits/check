@@ -2,7 +2,7 @@ import React from 'react';
 import { motion } from 'framer-motion';
 import { BookOpen, Briefcase, Award, Code2, Calendar } from 'lucide-react';
 import { resumeData } from '../data/resumeData';
-import './About.css';
+import '../styles/About.css';
 
 const About = () => {
   const { summary, location } = resumeData.personalInfo;

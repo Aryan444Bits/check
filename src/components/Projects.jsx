@@ -2,7 +2,7 @@ import React, { useState, useRef } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import { Search, Github, ExternalLink, ShieldCheck, AlertCircle, Cpu, MessageSquare } from 'lucide-react';
 import { resumeData } from '../data/resumeData';
-import './Projects.css';
+import '../styles/Projects.css';
 
 // Project Card Component that handles Tilt Animation
 const ProjectCard = ({ project }) => {

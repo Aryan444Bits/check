@@ -2,7 +2,7 @@ import React, { useState } from 'react';
 import { motion } from 'framer-motion';
 import { Terminal, Brain, Layers, Wrench } from 'lucide-react';
 import { resumeData } from '../data/resumeData';
-import './Skills.css';
+import '../styles/Skills.css';
 
 const categoryIcons = {
   "Programming Languages": <Terminal size={22} />,

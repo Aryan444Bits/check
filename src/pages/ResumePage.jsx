@@ -2,7 +2,7 @@ import React, { useEffect } from 'react';
 import { useNavigate } from 'react-router-dom';
 import { ArrowLeft, Printer, Mail, Phone, MapPin, Github, Linkedin, Award } from 'lucide-react';
 import { resumeData } from '../data/resumeData';
-import './ResumePage.css';
+import '../styles/ResumePage.css';
 
 const ResumePage = () => {
   const navigate = useNavigate();

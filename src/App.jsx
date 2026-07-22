@@ -8,7 +8,7 @@ import MouseGlow from './components/MouseGlow';
 import BackgroundGrid from './components/BackgroundGrid';
 import Home from './pages/Home';
 import ResumePage from './pages/ResumePage';
-import './App.css';
+import './styles/App.css';
 
 // Initial preloader component
 const LoadingScreen = () => (

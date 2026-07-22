@@ -2,7 +2,7 @@ import React from 'react';
 import { motion } from 'framer-motion';
 import { Trophy, Users, Zap, ShieldAlert } from 'lucide-react';
 import { resumeData } from '../data/resumeData';
-import './Achievements.css';
+import '../styles/Achievements.css';
 
 const Achievements = () => {
   const achievements = resumeData.achievements;

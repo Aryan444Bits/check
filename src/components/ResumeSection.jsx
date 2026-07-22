@@ -3,7 +3,7 @@ import { Link } from 'react-router-dom';
 import { motion } from 'framer-motion';
 import { FileText, Download, ExternalLink, Mail, Phone, MapPin } from 'lucide-react';
 import { resumeData } from '../data/resumeData';
-import './ResumeSection.css';
+import '../styles/ResumeSection.css';
 
 const ResumeSection = () => {
   const { fullName, email, phone, location, summary } = resumeData.personalInfo;

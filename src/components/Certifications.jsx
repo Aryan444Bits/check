@@ -2,7 +2,7 @@ import React from 'react';
 import { motion } from 'framer-motion';
 import { Award, Calendar, ExternalLink, ShieldCheck } from 'lucide-react';
 import { resumeData } from '../data/resumeData';
-import './Certifications.css';
+import '../styles/Certifications.css';
 
 const Certifications = () => {
   const certs = resumeData.certifications;

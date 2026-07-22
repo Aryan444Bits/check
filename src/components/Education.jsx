@@ -2,7 +2,7 @@ import React from 'react';
 import { motion } from 'framer-motion';
 import { GraduationCap, Calendar, MapPin, BookOpen } from 'lucide-react';
 import { resumeData } from '../data/resumeData';
-import './Education.css';
+import '../styles/Education.css';
 
 const Education = () => {
   const educations = resumeData.education;

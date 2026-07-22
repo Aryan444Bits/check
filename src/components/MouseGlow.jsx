@@ -1,5 +1,5 @@
 import React, { useEffect, useState } from 'react';
-import './MouseGlow.css';
+import '../styles/MouseGlow.css';
 
 const MouseGlow = () => {
   const [mousePos, setMousePos] = useState({ x: 0, y: 0 });

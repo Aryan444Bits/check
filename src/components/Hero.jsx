@@ -2,13 +2,13 @@ import React, { useState, useEffect } from 'react';
 import { motion } from 'framer-motion';
 import { Github, Linkedin, Mail, FileText, ArrowRight, Award } from 'lucide-react';
 import { resumeData } from '../data/resumeData';
-import './Hero.css';
+import '../styles/Hero.css';
 
 const roles = [
-  "Machine Learning Engineer",
-  "NLP Specialist",
-  "Data Analyst",
-  "AI & Data Science Undergrad"
+  "Machine Learning Models",
+  "NLP & Intent Recognition Systems",
+  "Data Analysis Workflows",
+  "AI-Driven Solutions"
 ];
 
 const Hero = () => {

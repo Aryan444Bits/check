@@ -8,7 +8,7 @@ export const resumeData = {
     github: "https://github.com", // Linked in resume
     linkedin: "https://linkedin.com", // Linked in resume
     hackerrank: "https://hackerrank.com", // Linked in resume
-    summary: "Artificial Intelligence & Data Science undergraduate with hands-on experience in Machine Learning, Natural Language Processing (NLP), and Data Analysis. Skilled in Python, SQL, Scikit-learn, Pandas, and NumPy. Deployed a Data Science Internship, Engineered AI-driven projects, and solved 200+ Data Structures & Algorithms problems."
+    summary: "Artificial Intelligence & Data Science undergraduate with hands-on experience in Machine Learning, Natural Language Processing (NLP), and Data Analysis. Skilled in Python, SQL, Scikit-learn, Pandas, and NumPy. Completed a Data Science internship, engineered AI-driven projects, and solved 200+ Data Structures & Algorithms problems."
   },
   skills: [
     {
@@ -78,7 +78,7 @@ export const resumeData = {
       points: [
         "Processed and analyzed datasets of 10,000+ records using Python and Pandas, building ML models that achieved 87% prediction accuracy.",
         "Performed feature engineering that improved model performance by 12%, under mentorship in a structured, project-based curriculum.",
-        "Automated preprocessing workflows, cutting manual effort by 30%, and Deployed the final project’s end-to-end ML workflow from data cleaning to evaluation."
+        "Automated preprocessing workflows, cutting manual effort by 30%, and deployed the final project’s end-to-end ML workflow from data cleaning to evaluation."
       ],
       techStack: ["Python", "Pandas", "Machine Learning", "Feature Engineering", "Data Preprocessing"]
     }

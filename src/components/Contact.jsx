@@ -2,7 +2,7 @@ import React, { useState } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import { Mail, Phone, MapPin, Send, CheckCircle, AlertCircle, Github, Linkedin, Award } from 'lucide-react';
 import { resumeData } from '../data/resumeData';
-import './Contact.css';
+import '../styles/Contact.css';
 
 const Contact = () => {
   const { email, phone, location } = resumeData.personalInfo;

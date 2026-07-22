@@ -2,7 +2,7 @@ import React, { useState, useEffect } from 'react';
 import { Link, useLocation, useNavigate } from 'react-router-dom';
 import { motion, AnimatePresence } from 'framer-motion';
 import { Menu, X, ArrowUpRight } from 'lucide-react';
-import './Navbar.css';
+import '../styles/Navbar.css';
 
 const navItems = [
   { label: 'Home', id: 'home' },

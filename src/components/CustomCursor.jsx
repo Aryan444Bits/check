@@ -1,6 +1,6 @@
 import React, { useEffect, useState } from 'react';
 import { motion, useMotionValue, useSpring } from 'framer-motion';
-import './CustomCursor.css';
+import '../styles/CustomCursor.css';
 
 const CustomCursor = () => {
   const [isHovered, setIsHovered] = useState(false);

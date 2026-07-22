@@ -1,6 +1,6 @@
 import React from 'react';
 import { motion } from 'framer-motion';
-import './BackgroundGrid.css';
+import '../styles/BackgroundGrid.css';
 
 const BackgroundGrid = () => {
   // Generate random positions for floating particles/shapes representing data nodes

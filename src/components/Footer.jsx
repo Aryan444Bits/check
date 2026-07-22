@@ -1,6 +1,6 @@
 import React from 'react';
 import { ArrowUp, Github, Linkedin, Mail, Phone, Award } from 'lucide-react';
-import './Footer.css';
+import '../styles/Footer.css';
 
 const Footer = () => {
   const scrollToTop = () => {

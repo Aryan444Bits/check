@@ -10,6 +10,7 @@ import Certifications from '../components/Certifications';
 import Achievements from '../components/Achievements';
 import ResumeSection from '../components/ResumeSection';
 import Contact from '../components/Contact';
+import '../styles/Home.css';
 
 // Reusable scroll reveal animate wrapper
 const SectionReveal = ({ children }) => {
