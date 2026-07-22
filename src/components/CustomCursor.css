@@ -1,0 +1,45 @@
+.custom-cursor-ring {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  border: 1.5px solid var(--accent-primary);
+  pointer-events: none;
+  z-index: 9999;
+  transition: width 0.2s, height 0.2s, background-color 0.2s, border-color 0.2s;
+}
+
+.custom-cursor-ring.hovered {
+  width: 50px;
+  height: 50px;
+  background-color: rgba(108, 99, 255, 0.1);
+  border-color: var(--accent-secondary);
+}
+
+.custom-cursor-dot {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background-color: var(--accent-secondary);
+  pointer-events: none;
+  z-index: 9999;
+  transition: background-color 0.2s, transform 0.2s;
+}
+
+.custom-cursor-dot.hovered {
+  background-color: var(--accent-primary);
+  transform: scale(0.5);
+}
+
+/* Hide standard cursor on touch devices where fine pointer isn't available */
+@media (pointer: coarse) {
+  .custom-cursor-ring,
+  .custom-cursor-dot {
+    display: none;
+  }
+}

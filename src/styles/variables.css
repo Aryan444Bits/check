@@ -1,0 +1,44 @@
+:root {
+  /* Colors */
+  --bg-primary: #09090B;
+  --bg-secondary: #121218;
+  --text-primary: #FFFFFF;
+  --text-secondary: #A1A1AA;
+  --text-muted: #71717A;
+  
+  --accent-primary: #6C63FF;
+  --accent-primary-hover: #5b52eb;
+  --accent-primary-rgb: 108, 99, 255;
+  
+  --accent-secondary: #00D4FF;
+  --accent-secondary-hover: #00b9de;
+  --accent-secondary-rgb: 0, 212, 255;
+  
+  --border-color: rgba(255, 255, 255, 0.08);
+  --border-color-hover: rgba(255, 255, 255, 0.15);
+  
+  /* Glassmorphism settings */
+  --glass-bg: rgba(18, 18, 24, 0.65);
+  --glass-bg-hover: rgba(24, 24, 32, 0.75);
+  --glass-blur: blur(12px);
+  --glass-border: 1px solid var(--border-color);
+  --glass-border-hover: 1px solid var(--border-color-hover);
+  --glass-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.4);
+  --glass-glow: 0 0 20px rgba(108, 99, 255, 0.15);
+  
+  /* Fonts */
+  --font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  --font-heading: 'Outfit', var(--font-family);
+  
+  /* Dimensions & Spacing */
+  --navbar-height: 80px;
+  --container-width: 1200px;
+  --border-radius-sm: 8px;
+  --border-radius-md: 16px;
+  --border-radius-lg: 24px;
+  
+  /* Transitions */
+  --transition-fast: 0.2s ease;
+  --transition-normal: 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  --transition-slow: 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+}

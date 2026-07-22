@@ -1,0 +1,175 @@
+.education-section {
+  position: relative;
+  z-index: 5;
+  background-color: var(--bg-primary);
+}
+
+.education-timeline {
+  position: relative;
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 1rem 0;
+}
+
+.edu-line {
+  position: absolute;
+  left: 28px;
+  top: 0;
+  width: 2px;
+  height: 100%;
+  background: linear-gradient(
+    to bottom,
+    var(--accent-secondary) 0%,
+    var(--accent-primary) 50%,
+    rgba(255, 255, 255, 0.05) 100%
+  );
+  opacity: 0.5;
+}
+
+.edu-timeline-item {
+  display: flex;
+  margin-bottom: 2.5rem;
+  position: relative;
+}
+
+.edu-timeline-item:last-child {
+  margin-bottom: 0;
+}
+
+.edu-node-container {
+  width: 60px;
+  display: flex;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.edu-node {
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  background-color: var(--bg-secondary);
+  border: 2px solid var(--accent-secondary);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--accent-primary);
+  z-index: 2;
+  box-shadow: 0 0 12px rgba(0, 212, 255, 0.2);
+}
+
+.edu-content {
+  flex-grow: 1;
+  padding: 2rem;
+  background: rgba(18, 18, 24, 0.45);
+  margin-left: 1rem;
+}
+
+.edu-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  flex-wrap: wrap;
+  gap: 1rem;
+  border-bottom: 1px solid var(--border-color);
+  padding-bottom: 1.25rem;
+  margin-bottom: 1.5rem;
+}
+
+.edu-meta-left {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.edu-degree {
+  font-size: 1.4rem;
+  font-weight: 700;
+  color: #fff;
+}
+
+.edu-institution {
+  font-size: 1.05rem;
+  font-weight: 500;
+  color: var(--accent-primary);
+}
+
+.edu-meta-right {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 6px;
+}
+
+@media (max-width: 768px) {
+  .edu-meta-right {
+    align-items: flex-start;
+  }
+}
+
+.edu-duration, .edu-location {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  color: var(--text-muted);
+  font-size: 0.9rem;
+}
+
+/* Coursework details block */
+.edu-details-block {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.coursework-title {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: var(--text-primary);
+}
+
+.coursework-text {
+  font-size: 0.95rem;
+  color: var(--text-secondary);
+  line-height: 1.5;
+  display: none; /* Hide raw string text since we render beautiful tag pills instead */
+}
+
+.course-tags-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-top: 4px;
+}
+
+.course-tag {
+  background-color: rgba(108, 99, 255, 0.08);
+  border: 1px solid rgba(108, 99, 255, 0.2);
+  color: var(--accent-secondary);
+  font-size: 0.8rem;
+  font-weight: 500;
+  padding: 0.35rem 0.75rem;
+  border-radius: 100px;
+}
+
+@media (max-width: 768px) {
+  .edu-line {
+    left: 18px;
+  }
+  .edu-node-container {
+    width: 40px;
+  }
+  .edu-node {
+    width: 32px;
+    height: 32px;
+  }
+  .edu-content {
+    padding: 1.5rem;
+    margin-left: 0.5rem;
+  }
+  .edu-degree {
+    font-size: 1.2rem;
+  }
+}

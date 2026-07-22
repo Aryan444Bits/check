@@ -1,0 +1,320 @@
+.hero-section {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  position: relative;
+  padding-top: var(--navbar-height);
+  overflow: hidden;
+  z-index: 5;
+}
+
+.hero-container {
+  display: grid;
+  grid-template-columns: 1.2fr 0.8fr;
+  align-items: center;
+  gap: 4rem;
+  width: 100%;
+}
+
+@media (max-width: 968px) {
+  .hero-container {
+    grid-template-columns: 1fr;
+    gap: 3rem;
+    padding-bottom: 5rem;
+    text-align: center;
+  }
+}
+
+.hero-content {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+@media (max-width: 968px) {
+  .hero-content {
+    align-items: center;
+  }
+}
+
+/* Badge overlay */
+.hero-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px solid var(--border-color);
+  padding: 0.5rem 1rem;
+  border-radius: 100px;
+  font-size: 0.85rem;
+  font-weight: 500;
+  color: var(--text-secondary);
+  width: max-content;
+}
+
+.badge-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background-color: #10B981;
+  box-shadow: 0 0 10px #10B981;
+  animation: pulse-glow 2s infinite ease-in-out;
+}
+
+/* Greeting name */
+.hero-greeting {
+  font-size: 3.5rem;
+  font-weight: 800;
+  line-height: 1.1;
+  letter-spacing: -0.04em;
+}
+
+@media (max-width: 768px) {
+  .hero-greeting {
+    font-size: 2.8rem;
+  }
+}
+
+.highlight-text {
+  background: linear-gradient(135deg, var(--accent-primary) 0%, var(--accent-secondary) 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* Role typing animation wrapper */
+.hero-role-container {
+  font-family: var(--font-heading);
+  font-size: 1.8rem;
+  font-weight: 600;
+  color: var(--text-primary);
+  height: 2.2rem;
+  display: flex;
+  align-items: center;
+}
+
+@media (max-width: 768px) {
+  .hero-role-container {
+    font-size: 1.4rem;
+    height: 1.8rem;
+  }
+}
+
+.role-prefix {
+  color: var(--text-secondary);
+}
+
+.role-text {
+  color: var(--accent-secondary);
+  text-shadow: 0 0 20px rgba(0, 212, 255, 0.15);
+  margin-left: 8px;
+}
+
+.cursor-blink {
+  color: var(--accent-secondary);
+  animation: pulse-glow 0.8s infinite steps(2);
+}
+
+.hero-summary {
+  color: var(--text-secondary);
+  font-size: 1.1rem;
+  line-height: 1.6;
+  max-width: 600px;
+}
+
+@media (max-width: 768px) {
+  .hero-summary {
+    font-size: 1rem;
+  }
+}
+
+/* Action button actions */
+.hero-actions {
+  display: flex;
+  gap: 1.25rem;
+  margin-top: 1rem;
+}
+
+@media (max-width: 576px) {
+  .hero-actions {
+    flex-direction: column;
+    width: 100%;
+    gap: 0.75rem;
+  }
+  .hero-actions .btn {
+    width: 100%;
+  }
+}
+
+/* Social links */
+.hero-socials {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  margin-top: 1.5rem;
+}
+
+.socials-label {
+  color: var(--text-muted);
+  font-size: 0.85rem;
+  font-weight: 500;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.socials-list {
+  display: flex;
+  gap: 0.75rem;
+}
+
+.social-icon-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  background-color: rgba(255, 255, 255, 0.03);
+  border: 1px solid var(--border-color);
+  color: var(--text-secondary);
+  transition: all var(--transition-normal);
+}
+
+.social-icon-btn:hover {
+  color: #fff;
+  border-color: var(--accent-secondary);
+  background-color: rgba(0, 212, 255, 0.05);
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(0, 212, 255, 0.15);
+}
+
+/* Right graphic column */
+.hero-graphic {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  height: 400px;
+}
+
+@media (max-width: 968px) {
+  .hero-graphic {
+    height: 320px;
+    max-width: 400px;
+    margin: 0 auto;
+  }
+}
+
+.graphic-glow-under {
+  position: absolute;
+  width: 250px;
+  height: 250px;
+  background: radial-gradient(circle, rgba(108, 99, 255, 0.2) 0%, transparent 70%);
+  filter: blur(40px);
+  z-index: 1;
+}
+
+.ai-network-svg {
+  width: 100%;
+  height: 100%;
+  max-width: 400px;
+  z-index: 2;
+  filter: drop-shadow(0 0 15px rgba(108, 99, 255, 0.1));
+}
+
+/* Floating cards */
+.floating-metric-card {
+  position: absolute;
+  padding: 0.6rem 1.2rem;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  border-radius: var(--border-radius-sm);
+  z-index: 3;
+  animation: float 6s infinite ease-in-out;
+  background-color: rgba(18, 18, 24, 0.8) !important;
+}
+
+.floating-metric-card.absolute-1 {
+  top: 10%;
+  right: 5%;
+  animation-delay: 0s;
+}
+
+.floating-metric-card.absolute-2 {
+  bottom: 20%;
+  left: 0%;
+  animation-delay: 2s;
+}
+
+.floating-metric-card.absolute-3 {
+  top: 60%;
+  right: 0%;
+  animation-delay: 4s;
+}
+
+.metric-tag {
+  font-size: 0.75rem;
+  color: var(--text-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  font-weight: 600;
+}
+
+.metric-val {
+  font-family: var(--font-heading);
+  font-size: 1.2rem;
+  font-weight: 700;
+  color: var(--accent-secondary);
+}
+
+/* Scroll indicator */
+.scroll-indicator-container {
+  position: absolute;
+  bottom: 2.5rem;
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  cursor: pointer;
+  z-index: 5;
+  transition: opacity var(--transition-fast);
+}
+
+.scroll-indicator-container:hover {
+  opacity: 0.8;
+}
+
+.scroll-label {
+  font-size: 0.75rem;
+  color: var(--text-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  font-weight: 500;
+}
+
+.scroll-mouse {
+  width: 22px;
+  height: 36px;
+  border: 2px solid var(--border-color);
+  border-radius: 20px;
+  display: flex;
+  justify-content: center;
+  padding-top: 6px;
+}
+
+.scroll-wheel {
+  width: 4px;
+  height: 8px;
+  background-color: var(--accent-secondary);
+  border-radius: 2px;
+  animation: pulse-glow 1.5s infinite;
+}
+
+@media (max-height: 700px) {
+  .scroll-indicator-container {
+    display: none;
+  }
+}
